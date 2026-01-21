@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TPA3255DDV")(type "KiCad")(uri "C:/Users/kshit/Downloads/TPA3255-DDV/KiCADv6/2026-01-19_19-49-31.kicad_sym")(options "")(descr ""))
+  (lib (name "LM5010ASD")(type "KiCad")(uri "C:/Users/kshit/Downloads/LM5010ASD/KiCADv6/2026-01-20_15-18-06.kicad_sym")(options "")(descr ""))
+  (lib (name "LM5012DDAR")(type "KiCad")(uri "C:/Users/kshit/Downloads/LM5012DDAR/KiCADv6/2026-01-20_21-10-23.kicad_sym")(options "")(descr ""))
+)
